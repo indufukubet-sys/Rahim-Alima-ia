@@ -1,0 +1,6 @@
+{
+  "name": "ALYA IA",
+  "description": "Advanced Paid AI Platform powered by Gemini with integrated Admin Console, token billing, multi-model generation, and expert AI tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
